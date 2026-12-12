@@ -1,0 +1,12 @@
+[package]
+name = "zed-cnab"
+version = "1.2.2"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"

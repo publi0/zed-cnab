@@ -1,0 +1,23 @@
+name = "CNAB"
+path_suffixes = [
+  "rem",
+  "ret",
+  "cnab",
+  "cnab240",
+  "cnab400",
+  "cnab150",
+  "cnab750",
+  "c240",
+  "c400",
+  "cb240",
+  "cb400",
+  "feb",
+  "pag",
+]
+# Matches CNAB 240, CNAB 400 (incl. BB TESTE), CNAB 750 (Pix), and CNAB 150 headers within Zed's 256-char first-line cap,
+# with optional UTF-8 BOM and without requiring exact line length so malformed files still open as CNAB.
+first_line_pattern = '^\x{feff}?([0-9]{3}00000.{9}[012][0-9]{14}|0[12](?i:REMESSA|RETORNO|TESTE  )[0-9]{2}|[Aa][12].{40}[0-9]{3}.{20}[0-9]{8})'
+tab_size = 1
+hard_tabs = false
+auto_indent_using_last_non_empty_line = false
+brackets = []

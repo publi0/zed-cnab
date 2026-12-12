@@ -1,0 +1,34 @@
+{
+  "languages": {
+    "CNAB": {
+      "remove_trailing_whitespace_on_save": false,
+      "ensure_final_newline_on_save": false,
+      "format_on_save": "off",
+      "soft_wrap": "none",
+      "semantic_tokens": "full",
+      "inlay_hints": {
+        "enabled": true,
+        "show_type_hints": true,
+        "show_parameter_hints": true,
+        "show_other_hints": true
+      },
+      "show_edit_predictions": false
+    }
+  },
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "lsp": {
+    "cnab-lsp": {
+      "settings": {
+        "inlayHintsMode": "summary",
+        "showLineBadge": true,
+        "showEndSummary": true,
+        "strictAscii": true,
+        "maxDiagnostics": 500
+      }
+    }
+  }
+}
